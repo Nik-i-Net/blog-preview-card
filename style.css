@@ -110,6 +110,10 @@ body {
   color: var(--gray-950);
   text-decoration: none;
   transition: 0.2s;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
 }
 
 .card-title > a:hover,
