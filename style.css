@@ -1,0 +1,141 @@
+@font-face {
+  font-family: "Figtree";
+  src: url("assets/fonts/Figtree-VariableFont_wght.ttf") format("truetype");
+  font-weight: 500 800;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  line-height: 1.5;
+}
+
+:root {
+  --yellow: hsl(47, 88%, 63%);
+  --white: hsl(0, 0%, 100%);
+  --gray-500: hsl(0, 0%, 42%);
+  --gray-950: hsl(0, 0%, 7%);
+
+  --font-weight-medium: 500;
+  --font-weight-extrabold: 800;
+
+  /* Default: sm, base, xl */
+  /* For mobile: xs, lg */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 0.75rem;
+  --spacing-lg: 1.5rem;
+
+  --breakpoint-mobile: 28rem; /* 448px */
+}
+
+body {
+  font-size: 1rem;
+  font-family: "Figtree", sans-serif;
+  line-height: 1.5;
+  font-weight: var(--font-weight-medium);
+  color: var(--gray-950);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: var(--yellow);
+  min-width: 20rem;
+}
+
+.card {
+  width: 85vw; /* 327 / 385 = 0.85 */
+  max-width: 24rem; /* 384px */
+  padding: var(--spacing-lg);
+  background-color: var(--white);
+  border: 1px solid var(--gray-950);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  box-shadow: 8px 8px 0 0 black;
+}
+
+.card-img {
+  border-radius: 10px;
+  height: 12.5rem; /* 200px */
+  object-fit: cover;
+  width: 100%;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  align-items: flex-start;
+}
+
+.card-tag {
+  background-color: var(--yellow);
+  border-radius: 4px;
+  padding: var(--spacing-xs) var(--spacing-md);
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-extrabold);
+
+  @media (width < 28rem) {
+    font-size: var(--text-xs);
+  }
+}
+
+.card-published-date {
+  font-size: var(--text-sm);
+
+  @media (width < 28rem) {
+    font-size: var(--text-xs);
+  }
+}
+
+.card-title {
+  font-size: var(--text-xl);
+  font-weight: var(--font-weight-extrabold);
+
+  @media (width < 28rem) {
+    font-size: var(--text-lg);
+  }
+}
+
+.card-title > a {
+  color: var(--gray-950);
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.card-title > a:hover,
+.card-title > a:active,
+.card-title > a:focus {
+  color: var(--yellow);
+}
+
+.card-description {
+  color: var(--gray-500);
+
+  @media (width < 28rem) {
+    font-size: var(--text-sm);
+  }
+}
+
+.card-author {
+  align-self: flex-start;
+  font-size: var(--text-sm);
+  font-weight: var(--font-weight-extrabold);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.card-author img {
+  width: 2rem;
+  height: auto;
+}
